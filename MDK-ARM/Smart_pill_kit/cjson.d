@@ -1,0 +1,10 @@
+smart_pill_kit\cjson.o: ..\USER\cJSON.c
+smart_pill_kit\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+smart_pill_kit\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+smart_pill_kit\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+smart_pill_kit\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+smart_pill_kit\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+smart_pill_kit\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h
+smart_pill_kit\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\float.h
+smart_pill_kit\cjson.o: ..\USER\cJSON.h
+smart_pill_kit\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h

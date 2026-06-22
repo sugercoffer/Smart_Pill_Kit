@@ -1,0 +1,9 @@
+smart_pill_kit\ringbuffer.o: ..\Utils\ringbuffer.c
+smart_pill_kit\ringbuffer.o: ..\Utils\ringBuffer.h
+smart_pill_kit\ringbuffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+smart_pill_kit\ringbuffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+smart_pill_kit\ringbuffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+smart_pill_kit\ringbuffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+smart_pill_kit\ringbuffer.o: ..\Utils\common.h
+smart_pill_kit\ringbuffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+smart_pill_kit\ringbuffer.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h

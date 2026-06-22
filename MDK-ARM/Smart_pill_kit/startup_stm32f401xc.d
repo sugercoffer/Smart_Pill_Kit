@@ -1,0 +1,1 @@
+smart_pill_kit\startup_stm32f401xc.o: startup_stm32f401xc.s
